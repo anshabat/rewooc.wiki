@@ -58,3 +58,4 @@
 ## Actions
 * calculate_totals() - update total info after changing data
 * save() - post order to database
+* payment_complete() - set order as paid. Order must have an ID to work properly
